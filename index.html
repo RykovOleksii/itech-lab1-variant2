@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <title>Лабораторна робота №1 - Варіант 2</title>
+</head>
+<body>
+    <header>
+        <h1>Лабораторна робота №1</h1>
+        <p>Основи побудови HTML-документів. Варіант 2.</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. Форматований текст</h2>
+            <p>
+                Хімічна реакція <b>ортофосфорної</b><br>
+                кислоти:
+                P<sub>2</sub>O<sub>5</sub>+3H<sub>2</sub>O&rarr;H<sub>3</sub>PO<sub>4</sub>
+            </p>
+            <p>
+                Спеціальні символи HTML:
+                &copy; &amp; &lt; &gt;
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Розподіл груп за спеціальностями</h2>
+            <ul>
+                <li>Системне програмування (СП)
+                    <ul>
+                        <li>СП-24-1</li>
+                        <li>СП-24-2</li>
+                    </ul>
+                </li>
+                <li>Комп'ютерні системи та мережі (КСМ)
+                    <ul>
+                        <li>КСМ-24-1</li>
+                        <li>КСМ-24-2</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. Прогноз погоди</h2>
+            <table border="1">
+                <caption>Прогноз погоди на п'ять днів</caption>
+                <tr>
+                    <th>День тижня</th>
+                    <th>Температура вдень</th>
+                    <th>Температура вночі</th>
+                    <th>Погодні умови</th>
+                </tr>
+                <tr>
+                    <td>Понеділок</td>
+                    <td>+5 &deg;C</td>
+                    <td>+1 &deg;C</td>
+                    <td>Хмарно</td>
+                </tr>
+                <tr>
+                    <td>Вівторок</td>
+                    <td>+4 &deg;C</td>
+                    <td>0 &deg;C</td>
+                    <td>Дощ</td>
+                </tr>
+                <tr>
+                    <td>Середа</td>
+                    <td>+3 &deg;C</td>
+                    <td>-1 &deg;C</td>
+                    <td>Хмарно</td>
+                </tr>
+                <tr>
+                    <td>Четвер</td>
+                    <td>+2 &deg;C</td>
+                    <td>-2 &deg;C</td>
+                    <td>Сніг</td>
+                </tr>
+                <tr>
+                    <td>П'ятниця</td>
+                    <td>+6 &deg;C</td>
+                    <td>+2 &deg;C</td>
+                    <td>Сонячно</td>
+                </tr>
+            </table>
+            <p><i>Наведені дані є навчальним прикладом.</i></p>
+        </section>
+
+        <section>
+            <h2>4. Форма для пошуку</h2>
+            <form action="https://www.google.com/search" method="get">
+                <p>
+                    <label for="search">Пошуковий запит:</label>
+                    <input type="text" id="search" name="q">
+                    <input type="submit" value="Пошук">
+                    <input type="reset" value="Очистити">
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h2>5. Гіперпосилання та зображення</h2>
+            <p>
+                <a href="weather.html">
+                    Детальніше про прогноз погоди
+                </a>
+            </p>
+            <p>
+                <img src="html-logo.png"
+                     alt="Логотип HTML"
+                     width="100">
+            </p>
+        </section>
+    </main>
+</body>
+</html>
